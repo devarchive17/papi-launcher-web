@@ -89,6 +89,8 @@ const translations = {
     downloadEyebrow: "Selecciona tu plataforma",
     downloadTitle: "Descargar PAPI LAUNCHER",
     downloadDesc: "Elige la versión que corresponde a tu sistema operativo.",
+    downloadLatest: "Última versión",
+    downloadAllReleases: "Ver todas las versiones",
     dlWindowsTitle: "Windows",
     dlWindowsSub: "Ejecutable .exe",
     dlWindowsBtn: "Descargar .exe",
@@ -272,6 +274,8 @@ const translations = {
     downloadEyebrow: "Select your platform",
     downloadTitle: "Download PAPI LAUNCHER",
     downloadDesc: "Choose the version that matches your operating system.",
+    downloadLatest: "Latest version",
+    downloadAllReleases: "See all releases",
     dlWindowsTitle: "Windows",
     dlWindowsSub: "Executable .exe",
     dlWindowsBtn: "Download .exe",
@@ -476,6 +480,30 @@ closeDownloadBtn.addEventListener("click", cerrarDescargas);
 downloadOverlay.addEventListener("click", (e) => {
   if (e.target === downloadOverlay) cerrarDescargas();
 });
+
+// ─── GitHub Releases: apuntar las descargas a la última versión ──
+// Siempre /latest, nunca una versión fija. Fallback (sin JS o si la API
+// falla): los href de index.html van a .../releases/latest, que GitHub
+// redirige a la release más nueva.
+// shortcut: API sin token = 60 peticiones/h por IP; si se agota, queda el fallback.
+fetch("https://api.github.com/repos/devarchive17/papi-launcher/releases/latest", {
+  headers: { Accept: "application/vnd.github+json" },
+})
+  .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+  .then((rel) => {
+    const tag = document.getElementById("latest-version");
+    if (tag && rel.tag_name) tag.textContent = rel.tag_name;
+    (rel.assets || []).forEach((a) => {
+      ["exe", "sh", "jar"].forEach((ext) => {
+        if (a.name.toLowerCase().endsWith("." + ext) && a.browser_download_url) {
+          document.querySelectorAll(`[data-download="${ext}"]`).forEach((btn) => {
+            btn.href = a.browser_download_url;
+          });
+        }
+      });
+    });
+  })
+  .catch(() => {});
 
 // ─── Social Section ────────────────────────────────────────────
 const socialOverlay = document.getElementById("social-section");

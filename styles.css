@@ -1299,6 +1299,17 @@ h2 {
   font-size: 0.96rem;
 }
 
+.download-version {
+  margin: -22px 0 30px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.download-version a {
+  color: var(--green);
+  text-decoration: underline;
+}
+
 .download-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
