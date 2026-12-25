@@ -32,7 +32,7 @@
           <a href="#caracteristicas" data-i18n="navFeatures">Características</a>
           <a href="#" data-open-docs data-i18n="navDocs">Docs</a>
           <a href="#" data-open-social data-i18n="navSocial">Sociales</a>
-          <a href="https://github.com/endersan17/papi-launcher" target="_blank">GitHub</a>
+          <a href="https://github.com/devarchive17/papi-launcher" target="_blank">GitHub</a>
           <a href="https://discord.gg/xvHtwE7QUv" target="_blank">Discord</a>
           <a href="https://www.youtube.com/@papilauncher" target="_blank">YouTube</a>
           <button class="lang-toggle" id="lang-toggle" aria-label="Cambiar idioma">
@@ -43,6 +43,11 @@
     </header>
 
     <main>
+      <aside class="announce" id="announce" aria-label="Anuncio">
+        <p data-i18n="barText">🚀 <strong>¡Papi Launcher tiene novedades!</strong> Estamos preparando Papi Launcher Prime.</p>
+        <a href="#prime" data-i18n="barLink">Leer el anuncio</a>
+        <button type="button" id="announce-close" aria-label="Cerrar anuncio">×</button>
+      </aside>
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-overlay"></div>
         <div class="hero-content">
@@ -58,7 +63,7 @@
           </p>
           <div class="hero-actions" aria-label="Acciones principales">
             <a class="button button-primary" href="#" data-open-download data-i18n="downloadBtn">Descargar</a>
-            <a class="button button-secondary" href="https://github.com/endersan17/papi-launcher" target="_blank" data-i18n="githubBtn">GitHub</a>
+            <a class="button button-secondary" href="https://github.com/devarchive17/papi-launcher" target="_blank" data-i18n="githubBtn">GitHub</a>
             <a class="button button-secondary" href="#" data-open-docs data-i18n="docsBtn">Ver Documentación</a>
           </div>
           <div class="hero-pills">
@@ -71,6 +76,30 @@
         <a class="scroll-cue" href="#vista-previa" aria-label="Ir a vista previa">
           <span></span>
         </a>
+      </section>
+
+      <section class="section prime" id="prime" aria-labelledby="prime-title">
+        <h2 id="prime-title" data-i18n="primeTitle">🚀 ¡PAPI LAUNCHER TIENE NOVEDADES!</h2>
+        <p class="prime-lead" data-i18n="primeSoon">¡Estamos preparando algo nuevo! 👀</p>
+        <p data-i18n="primeIntro">Estamos trabajando en <strong>Papi Launcher Prime</strong>, una nueva versión del launcher que contará con una estructura completamente renovada y una nueva identidad visual.</p>
+        <div class="prime-grid">
+          <div class="prime-box">
+            <h3 data-i18n="primeQ1">¿Qué pasará con el launcher actual?</h3>
+            <p data-i18n="primeA1">El launcher que ya conocen pasará a llamarse <strong>Papi Launcher Legacy</strong>.</p>
+            <ul>
+              <li data-i18n="primeL1">🛠️ Seguirá recibiendo actualizaciones de estabilidad.</li>
+              <li data-i18n="primeL2">🚫 Ya no recibirá nuevas funcionalidades.</li>
+              <li data-i18n="primeL3">✨ Las nuevas funciones serán exclusivas de Prime.</li>
+            </ul>
+          </div>
+          <div class="prime-box prime-box-new">
+            <h3 data-i18n="primeQ2">¿Y cómo pasamos a Prime?</h3>
+            <p data-i18n="primeA2">¡No se preocupen! También estamos preparando un <strong>sistema de migración completo</strong> para facilitar el paso de Legacy a Prime.</p>
+          </div>
+        </div>
+        <p class="prime-lead" data-i18n="primeStart">¡Esto es solo el comienzo! 🔥</p>
+        <p data-i18n="primeWork">Seguimos trabajando para traerles una nueva experiencia con Papi Launcher.</p>
+        <p data-i18n="primeThanks">¡Gracias por acompañarnos! ❤️</p>
       </section>
 
       <section class="section launcher-preview" id="vista-previa" aria-labelledby="preview-title">
@@ -308,17 +337,17 @@
           <h2 id="links-title" data-i18n="linksTitle">Conéctate con la comunidad</h2>
         </div>
         <div class="links-grid reveal">
-          <a href="https://github.com/endersan17/papi-launcher" target="_blank" class="links-card">
+          <a href="https://github.com/devarchive17/papi-launcher" target="_blank" class="links-card">
             <span>🔗</span>
             <span>GitHub</span>
-            <span>github.com/endersan17/papi-launcher</span>
+            <span>github.com/devarchive17/papi-launcher</span>
           </a>
           <a href="https://discord.gg/xvHtwE7QUv" target="_blank" class="links-card">
             <span>💬</span>
             <span>Discord</span>
             <span>discord.gg/xvHtwE7QUv</span>
           </a>
-          <a href="https://github.com/endersan17/papi-launcher/issues" target="_blank" class="links-card">
+          <a href="https://github.com/devarchive17/papi-launcher/issues" target="_blank" class="links-card">
             <span>🐛</span>
             <span>Issues</span>
             <span>Reporta bugs o sugiere mejoras</span>
@@ -467,7 +496,7 @@
           <div class="docs-actions">
             <a class="button button-primary" href="#" data-scroll-guias data-i18n="docsVerGuias">Ver Guías</a>
             <a class="button button-secondary" href="https://docs.hmcl.net/help.html" target="_blank" data-i18n="docsHmclHelp">Documentación HMCL</a>
-            <a class="button button-secondary" href="https://github.com/endersan17/papi-launcher" target="_blank">GitHub</a>
+            <a class="button button-secondary" href="https://github.com/devarchive17/papi-launcher" target="_blank">GitHub</a>
           </div>
         </div>
 
@@ -498,7 +527,7 @@
               <span class="docs-step-num">1</span>
               <div>
                 <h3 data-i18n="docsStep1Title">Descarga</h3>
-                <p data-i18n="docsStep1Desc">Descarga la última versión desde <a href="https://github.com/endersan17/papi-launcher/releases" target="_blank">GitHub Releases</a> — elige <strong>.jar</strong>, <strong>.exe</strong> o <strong>.sh</strong> según tu sistema operativo.</p>
+                <p data-i18n="docsStep1Desc">Descarga la última versión desde <a href="https://github.com/devarchive17/papi-launcher/releases" target="_blank">GitHub Releases</a> — elige <strong>.jar</strong>, <strong>.exe</strong> o <strong>.sh</strong> según tu sistema operativo.</p>
               </div>
             </div>
             <div class="docs-step reveal">
@@ -813,7 +842,7 @@
           <span>Papi Launcher</span>
         </a>
         <div class="footer-links">
-          <a href="https://github.com/endersan17/papi-launcher" target="_blank">GitHub</a>
+          <a href="https://github.com/devarchive17/papi-launcher" target="_blank">GitHub</a>
           <a href="https://discord.gg/xvHtwE7QUv" target="_blank">Discord</a>
           <a href="https://www.youtube.com/@papilauncher" target="_blank">YouTube</a>
         </div>

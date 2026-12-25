@@ -2072,3 +2072,71 @@ h2 {
   background: #ffb733;
   transform: translateY(-1px);
 }
+
+/* ─── Anuncio Papi Launcher Prime ─────────────────────────── */
+.announce {
+  position: absolute;
+  top: 77px;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 6px 56px 6px 16px;
+  background: #0d2416;
+  border-bottom: 1px solid var(--green);
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+.announce[hidden] { display: none; }
+.announce p { margin: 0; }
+.announce a {
+  color: var(--green);
+  font-weight: 800;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+.announce button {
+  position: absolute;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.announce a:focus-visible,
+.announce button:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+
+.prime { scroll-margin-top: 90px; text-align: center; }
+.prime h2 { margin: 0 0 16px; font-size: clamp(1.6rem, 4vw, 2.6rem); }
+.prime p { max-width: 68ch; margin: 10px auto; color: var(--muted); line-height: 1.7; }
+.prime strong { color: var(--text); }
+.prime .prime-lead { color: var(--green); font-weight: 800; font-size: 1.15rem; }
+.prime-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 32px 0;
+  text-align: left;
+}
+.prime-box {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.prime-box-new { border-color: var(--green); box-shadow: 0 0 28px rgba(124, 255, 130, 0.18); }
+.prime-box h3 { margin: 0 0 8px; }
+.prime-box ul { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+
+@media (max-width: 900px) {
+  .prime-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .announce { top: 69px; justify-content: flex-start; flex-wrap: wrap; gap: 2px 10px; font-size: 0.82rem; }
+}

@@ -1,6 +1,22 @@
 // ─── Translation System ────────────────────────────────────────
 const translations = {
   es: {
+    // Anuncio Prime
+    barText: "🚀 <strong>¡Papi Launcher tiene novedades!</strong> Estamos preparando Papi Launcher Prime.",
+    barLink: "Leer el anuncio",
+    primeTitle: "🚀 ¡PAPI LAUNCHER TIENE NOVEDADES!",
+    primeSoon: "¡Estamos preparando algo nuevo! 👀",
+    primeIntro: "Estamos trabajando en <strong>Papi Launcher Prime</strong>, una nueva versión del launcher que contará con una estructura completamente renovada y una nueva identidad visual.",
+    primeQ1: "¿Qué pasará con el launcher actual?",
+    primeA1: "El launcher que ya conocen pasará a llamarse <strong>Papi Launcher Legacy</strong>.",
+    primeL1: "🛠️ Seguirá recibiendo actualizaciones de estabilidad.",
+    primeL2: "🚫 Ya no recibirá nuevas funcionalidades.",
+    primeL3: "✨ Las nuevas funciones serán exclusivas de Prime.",
+    primeQ2: "¿Y cómo pasamos a Prime?",
+    primeA2: "¡No se preocupen! También estamos preparando un <strong>sistema de migración completo</strong> para facilitar el paso de Legacy a Prime.",
+    primeStart: "¡Esto es solo el comienzo! 🔥",
+    primeWork: "Seguimos trabajando para traerles una nueva experiencia con Papi Launcher.",
+    primeThanks: "¡Gracias por acompañarnos! ❤️",
     // Navegación
     navDownload: "Descargar",
     navFeatures: "Características",
@@ -110,7 +126,7 @@ const translations = {
     docsPrimerosPasos: "Primeros Pasos",
     docsComienza: "Comienza con PAPI LAUNCHER",
     docsStep1Title: "Descarga",
-    docsStep1Desc: "Descarga la última versión desde <a href=\"https://github.com/endersan17/papi-launcher/releases\" target=\"_blank\">GitHub Releases</a> — elige <strong>.jar</strong>, <strong>.exe</strong> o <strong>.sh</strong> según tu sistema operativo.",
+    docsStep1Desc: "Descarga la última versión desde <a href=\"https://github.com/devarchive17/papi-launcher/releases\" target=\"_blank\">GitHub Releases</a> — elige <strong>.jar</strong>, <strong>.exe</strong> o <strong>.sh</strong> según tu sistema operativo.",
     docsStep2Title: "Ejecuta",
     docsStep2Desc: "Ejecuta el <strong>.jar</strong> (requiere Java 11+), el <strong>.exe</strong> en Windows o el <strong>.sh</strong> en Linux/macOS.",
     docsStep3Title: "Juega",
@@ -186,6 +202,22 @@ const translations = {
     docsPlataformasTitle: "Compatibilidad",
   },
   en: {
+    // Anuncio Prime
+    barText: "🚀 <strong>Papi Launcher has news!</strong> We are working on Papi Launcher Prime.",
+    barLink: "Read the announcement",
+    primeTitle: "🚀 PAPI LAUNCHER HAS NEWS!",
+    primeSoon: "We are preparing something new! 👀",
+    primeIntro: "We are working on <strong>Papi Launcher Prime</strong>, a new version of the launcher with a completely rebuilt structure and a new visual identity.",
+    primeQ1: "What happens to the current launcher?",
+    primeA1: "The launcher you already know will be renamed <strong>Papi Launcher Legacy</strong>.",
+    primeL1: "🛠️ It will keep receiving stability updates.",
+    primeL2: "🚫 It will no longer receive new features.",
+    primeL3: "✨ New features will be exclusive to Prime.",
+    primeQ2: "And how do we move to Prime?",
+    primeA2: "Don't worry! We are also preparing a <strong>complete migration system</strong> to make the move from Legacy to Prime easier.",
+    primeStart: "This is only the beginning! 🔥",
+    primeWork: "We keep working to bring you a new experience with Papi Launcher.",
+    primeThanks: "Thanks for being with us! ❤️",
     // Navigation
     navDownload: "Download",
     navFeatures: "Features",
@@ -295,7 +327,7 @@ const translations = {
     docsPrimerosPasos: "Getting Started",
     docsComienza: "Get started with PAPI LAUNCHER",
     docsStep1Title: "Download",
-    docsStep1Desc: "Download the latest version from <a href=\"https://github.com/endersan17/papi-launcher/releases\" target=\"_blank\">GitHub Releases</a> — choose <strong>.jar</strong>, <strong>.exe</strong> or <strong>.sh</strong> according to your operating system.",
+    docsStep1Desc: "Download the latest version from <a href=\"https://github.com/devarchive17/papi-launcher/releases\" target=\"_blank\">GitHub Releases</a> — choose <strong>.jar</strong>, <strong>.exe</strong> or <strong>.sh</strong> according to your operating system.",
     docsStep2Title: "Run",
     docsStep2Desc: "Run the <strong>.jar</strong> (requires Java 11+), the <strong>.exe</strong> on Windows or the <strong>.sh</strong> on Linux/macOS.",
     docsStep3Title: "Play",
@@ -620,3 +652,14 @@ function scrollDocsTo(id) {
     docsOverlay.scrollTo({ top, behavior: "smooth" });
   }
 }
+// ─── Barra de anuncio ──────────────────────────────────────────
+// Si cambias de anuncio, cambia la clave para que vuelva a mostrarse.
+const ANNOUNCE_KEY = "papi-announce-prime";
+const announce = document.getElementById("announce");
+try {
+  if (localStorage.getItem(ANNOUNCE_KEY)) announce.hidden = true;
+} catch {}
+document.getElementById("announce-close").addEventListener("click", () => {
+  announce.hidden = true;
+  try { localStorage.setItem(ANNOUNCE_KEY, "1"); } catch {}
+});
