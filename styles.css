@@ -2140,3 +2140,7 @@ h2 {
 @media (max-width: 620px) {
   .announce { top: 69px; justify-content: flex-start; flex-wrap: wrap; gap: 2px 10px; font-size: 0.82rem; }
 }
+
+@media (max-width: 620px) {
+  .nav-brand-name { white-space: nowrap; font-size: 0.95rem; }
+}

@@ -8,7 +8,7 @@ const translations = {
     primeSoon: "¡Estamos preparando algo nuevo! 👀",
     primeIntro: "Estamos trabajando en <strong>Papi Launcher Prime</strong>, una nueva versión del launcher que contará con una estructura completamente renovada y una nueva identidad visual.",
     primeQ1: "¿Qué pasará con el launcher actual?",
-    primeA1: "El launcher que ya conocen pasará a llamarse <strong>Papi Launcher Legacy</strong>.",
+    primeA1: "El launcher que ya conocen ahora se llama <strong>Papi Launcher Legacy</strong>.",
     primeL1: "🛠️ Seguirá recibiendo actualizaciones de estabilidad.",
     primeL2: "🚫 Ya no recibirá nuevas funcionalidades.",
     primeL3: "✨ Las nuevas funciones serán exclusivas de Prime.",
@@ -40,7 +40,7 @@ const translations = {
     
     // Vista previa
     previewEyebrow: "Vista previa del Launcher",
-    previewTitle: "Así se ve PapiLauncher",
+    previewTitle: "Así se ve PapiLauncher Legacy",
     previewDesc: "Interfaz moderna, intuitiva y diseñada para que pases menos tiempo configurando y más tiempo jugando.",
     previewPill1: "⚡ Inicio rápido",
     previewPill2: "📦 Gestión de instancias",
@@ -48,9 +48,9 @@ const translations = {
     previewPill4: "🧩 Soporte para mods",
     
     // Descripción
-    descEyebrow: "Acerca de PAPI LAUNCHER",
+    descEyebrow: "Acerca de PAPI LAUNCHER LEGACY",
     descTitle: "Un fork con identidad propia",
-    descText: 'PAPI LAUNCHER es un launcher de Minecraft de <strong>código abierto (GPL v3)</strong> basado en <strong>Hello Minecraft! Launcher (HMCL)</strong> creado por <strong>huangyuhui</strong>. Mantenido por <strong>endersan17</strong>, este fork se enfoca en:',
+    descText: 'PAPI LAUNCHER LEGACY es un launcher de Minecraft de <strong>código abierto (GPL v3)</strong> basado en <strong>Hello Minecraft! Launcher (HMCL)</strong> creado por <strong>huangyuhui</strong>. Mantenido por <strong>endersan17</strong>, este fork se enfoca en:',
     descItem1: "🎨 Interfaz moderna con <strong>6 temas neón</strong> personalizables",
     descItem2: "📦 Sistema de <strong>contenedores</strong> para organizar mods, resource packs, shaders y mundos",
     descItem3: "🚀 Modo <strong>offline</strong> activado por defecto (sin registros)",
@@ -60,7 +60,7 @@ const translations = {
     // Características
     featuresEyebrow: "Características",
     featuresTitle: "Todo lo que necesitas en un solo launcher",
-    featuresDesc: "PAPI LAUNCHER incluye todo lo esencial para una experiencia Minecraft completa, sin publicidad, sin telemetría y con total transparencia.",
+    featuresDesc: "PAPI LAUNCHER LEGACY incluye todo lo esencial para una experiencia Minecraft completa, sin publicidad, sin telemetría y con total transparencia.",
     
     // Arquitectura
     archEyebrow: "Arquitectura Técnica",
@@ -92,7 +92,7 @@ const translations = {
     
     // Social
     socialTitle: "🚀 Únete a la Comunidad",
-    sPapiTitle: "Papi Launcher",
+    sPapiTitle: "Papi Launcher Legacy",
     sPapiSub: "Servidor Oficial de Discord",
     sPapiBtn: "Unirse al Servidor de Discord",
     sHmclTitle: "Chat de Grupo HMCL",
@@ -103,7 +103,7 @@ const translations = {
     
     // Descargas
     downloadEyebrow: "Selecciona tu plataforma",
-    downloadTitle: "Descargar PAPI LAUNCHER",
+    downloadTitle: "Descargar PAPI LAUNCHER LEGACY",
     downloadDesc: "Elige la versión que corresponde a tu sistema operativo.",
     downloadLatest: "Última versión",
     downloadAllReleases: "Ver todas las versiones",
@@ -119,12 +119,12 @@ const translations = {
     downloadFooter: "¿No sabes cuál elegir? Si tienes Java instalado, el .jar funciona en cualquier sistema operativo.",
     
     // Docs - Guías
-    docsDesc: "Bienvenido a la documentación de PAPI LAUNCHER, un launcher de Minecraft moderno, hermoso y potente basado en HMCL.",
+    docsDesc: "Bienvenido a la documentación de PAPI LAUNCHER LEGACY, un launcher de Minecraft moderno, hermoso y potente basado en HMCL.",
     docsVerGuias: "Ver Guías",
     docsHmclHelp: "Documentación HMCL",
     docsIndex: "📑 Índice",
     docsPrimerosPasos: "Primeros Pasos",
-    docsComienza: "Comienza con PAPI LAUNCHER",
+    docsComienza: "Comienza con PAPI LAUNCHER LEGACY",
     docsStep1Title: "Descarga",
     docsStep1Desc: "Descarga la última versión desde <a href=\"https://github.com/devarchive17/papi-launcher/releases\" target=\"_blank\">GitHub Releases</a> — elige <strong>.jar</strong>, <strong>.exe</strong> o <strong>.sh</strong> según tu sistema operativo.",
     docsStep2Title: "Ejecuta",
@@ -209,7 +209,7 @@ const translations = {
     primeSoon: "We are preparing something new! 👀",
     primeIntro: "We are working on <strong>Papi Launcher Prime</strong>, a new version of the launcher with a completely rebuilt structure and a new visual identity.",
     primeQ1: "What happens to the current launcher?",
-    primeA1: "The launcher you already know will be renamed <strong>Papi Launcher Legacy</strong>.",
+    primeA1: "The launcher you already know is now called <strong>Papi Launcher Legacy</strong>.",
     primeL1: "🛠️ It will keep receiving stability updates.",
     primeL2: "🚫 It will no longer receive new features.",
     primeL3: "✨ New features will be exclusive to Prime.",
@@ -241,7 +241,7 @@ const translations = {
     
     // Preview
     previewEyebrow: "Launcher Preview",
-    previewTitle: "This is PapiLauncher",
+    previewTitle: "This is PapiLauncher Legacy",
     previewDesc: "Modern, intuitive interface designed so you spend less time configuring and more time playing.",
     previewPill1: "⚡ Fast startup",
     previewPill2: "📦 Instance management",
@@ -249,9 +249,9 @@ const translations = {
     previewPill4: "🧩 Mod support",
     
     // Description
-    descEyebrow: "About PAPI LAUNCHER",
+    descEyebrow: "About PAPI LAUNCHER LEGACY",
     descTitle: "A fork with its own identity",
-    descText: 'PAPI LAUNCHER is an <strong>open-source (GPL v3)</strong> Minecraft launcher based on <strong>Hello Minecraft! Launcher (HMCL)</strong> created by <strong>huangyuhui</strong>. Maintained by <strong>endersan17</strong>, this fork focuses on:',
+    descText: 'PAPI LAUNCHER LEGACY is an <strong>open-source (GPL v3)</strong> Minecraft launcher based on <strong>Hello Minecraft! Launcher (HMCL)</strong> created by <strong>huangyuhui</strong>. Maintained by <strong>endersan17</strong>, this fork focuses on:',
     descItem1: "🎨 Modern interface with <strong>6 neon themes</strong> customizable",
     descItem2: "📦 <strong>Container</strong> system to organize mods, resource packs, shaders and worlds",
     descItem3: "🚀 <strong>Offline</strong> mode enabled by default (no registration)",
@@ -261,7 +261,7 @@ const translations = {
     // Features
     featuresEyebrow: "Features",
     featuresTitle: "Everything you need in one launcher",
-    featuresDesc: "PAPI LAUNCHER includes everything essential for a complete Minecraft experience, no ads, no telemetry and total transparency.",
+    featuresDesc: "PAPI LAUNCHER LEGACY includes everything essential for a complete Minecraft experience, no ads, no telemetry and total transparency.",
     
     // Architecture
     archEyebrow: "Technical Architecture",
@@ -293,7 +293,7 @@ const translations = {
     
     // Social
     socialTitle: "🚀 Join the Community",
-    sPapiTitle: "Papi Launcher",
+    sPapiTitle: "Papi Launcher Legacy",
     sPapiSub: "Official Discord Server",
     sPapiBtn: "Join Discord Server",
     sHmclTitle: "HMCL Group Chat",
@@ -304,7 +304,7 @@ const translations = {
     
     // Downloads
     downloadEyebrow: "Select your platform",
-    downloadTitle: "Download PAPI LAUNCHER",
+    downloadTitle: "Download PAPI LAUNCHER LEGACY",
     downloadDesc: "Choose the version that matches your operating system.",
     downloadLatest: "Latest version",
     downloadAllReleases: "See all releases",
@@ -320,12 +320,12 @@ const translations = {
     downloadFooter: "Not sure which to pick? If you have Java installed, the .jar works on any operating system.",
     
     // Docs - Guides
-    docsDesc: "Welcome to the PAPI LAUNCHER documentation, a modern, beautiful and powerful Minecraft launcher based on HMCL.",
+    docsDesc: "Welcome to the PAPI LAUNCHER LEGACY documentation, a modern, beautiful and powerful Minecraft launcher based on HMCL.",
     docsVerGuias: "View Guides",
     docsHmclHelp: "HMCL Documentation",
     docsIndex: "📑 Index",
     docsPrimerosPasos: "Getting Started",
-    docsComienza: "Get started with PAPI LAUNCHER",
+    docsComienza: "Get started with PAPI LAUNCHER LEGACY",
     docsStep1Title: "Download",
     docsStep1Desc: "Download the latest version from <a href=\"https://github.com/devarchive17/papi-launcher/releases\" target=\"_blank\">GitHub Releases</a> — choose <strong>.jar</strong>, <strong>.exe</strong> or <strong>.sh</strong> according to your operating system.",
     docsStep2Title: "Run",
